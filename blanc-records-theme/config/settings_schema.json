@@ -166,5 +166,16 @@
         "info": "La barra solo se muestra a quien compra desde este país."
       }
     ]
+  },
+  {
+    "name": "Brevo",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brevo_form_url",
+        "label": "Enlace del formulario de Brevo",
+        "info": "Brevo > Formularios > Compartir > HTML: el enlace del action (…sibforms.com/serve/…). Vacío = no enviar a Brevo."
+      }
+    ]
   }
 ]

@@ -796,3 +796,26 @@
       box.hidden = false;
     });
 })();
+
+/* Brevo: cada alta de newsletter (formularios de cliente) se copia también a la lista de Brevo */
+(function () {
+  var url = window.BR_BREVO;
+  if (!url) return;
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || e.defaultPrevented || f.dataset.brevoSent || f.id === 'bis-form') return;
+    var type = f.querySelector('input[name="form_type"]');
+    var mail = f.querySelector('input[name="contact[email]"]');
+    if (!type || type.value !== 'customer' || !mail || !/^\S+@\S+\.\S+$/.test(mail.value.trim())) return;
+    e.preventDefault();
+    f.dataset.brevoSent = '1';
+    var fd = new FormData();
+    fd.append('EMAIL', mail.value.trim());
+    fd.append('email_address_check', '');
+    fd.append('locale', (document.documentElement.lang || 'es').slice(0, 2));
+    var done = false;
+    var go = function () { if (done) return; done = true; HTMLFormElement.prototype.submit.call(f); };
+    try { fetch(url, { method: 'POST', mode: 'no-cors', body: fd, keepalive: true }).then(go, go); } catch (err) { go(); }
+    setTimeout(go, 1500);
+  });
+})();
