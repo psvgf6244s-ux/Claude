@@ -4,11 +4,12 @@
     "pagination": "Pagination",
     "404": "This page does not exist or is no longer available.",
     "password_title": "Coming soon",
-    "password_text": "The store opens with the next drop. Leave your email and we will let you know.",
+    "password_text": "Drop 01 is on its way. One run, no restocks. Sign up and get in before anyone else.",
     "password_enter": "Enter with password",
     "password_label": "Password",
     "password_submit": "Enter",
-    "meta_description": "BLANC RECORDS: ropa en tiradas únicas. Drop 01 con camisetas, manga larga y sudadera. Envíos desde Pamplona."
+    "meta_description": "BLANC RECORDS: ropa en tiradas únicas. Drop 01 con camisetas, manga larga y sudadera. Envíos desde Pamplona.",
+    "password_notify": "Notify me"
   },
   "accessibility": {
     "skip": "Skip to content",
