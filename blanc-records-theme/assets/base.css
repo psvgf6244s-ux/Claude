@@ -728,3 +728,19 @@ button,input,textarea,select{font:inherit;color:inherit}
 
 /* prelanzamiento en móvil: foto vertical con la escena entera */
 @media (max-width:640px){.pw2__bg{object-position:50% 38%}.pw2__shade{background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 52%,rgba(0,0,0,.55) 68%,rgba(0,0,0,.85) 100%)}}
+
+/* prelanzamiento en móvil: titular en el cielo, escena en el centro, email abajo */
+@media (max-width:640px){
+.pw2{grid-template-rows:auto auto auto auto auto minmax(36vh,1fr) auto auto;row-gap:0}
+.pw2__mid{display:contents}
+.pw2__top{grid-row:1}
+.pw2__k{grid-row:2;justify-self:center;margin-top:18px}
+.pw2__title,.pw2__name{grid-row:3;justify-self:center;text-align:center;margin-top:8px}
+.pw2__cd{grid-row:4;justify-self:center;margin-top:12px}
+.pw2__txt{grid-row:5;justify-self:center;text-align:center;margin-top:10px}
+.pw2__form{grid-row:7;justify-self:stretch;width:100%;margin-top:0}
+.pw2__foot{grid-row:8;margin-top:18px}
+.pw2__shade{background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.15) 26%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 62%,rgba(0,0,0,.6) 76%,rgba(0,0,0,.88) 100%)}
+.pw2__bg{object-position:50% 50%}
+}
+@media (max-width:640px){.pw2__k,.pw2__title,.pw2__name,.pw2__cd,.pw2__txt,.pw2__form{position:relative;z-index:1}}
