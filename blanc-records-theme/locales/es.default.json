@@ -4,11 +4,11 @@
     "pagination": "Paginación",
     "404": "Esta página no existe o ya no está disponible.",
     "password_title": "Muy pronto",
-    "password_text": "Drop 01 en camino. Tirada única, sin reposición. Apúntate y entra antes que nadie.",
+    "password_text": "Drop 01 en camino. Apúntate y entra antes que nadie.",
     "password_enter": "Entrar con contraseña",
     "password_label": "Contraseña",
     "password_submit": "Entrar",
-    "meta_description": "BLANC RECORDS: ropa en tiradas únicas. Drop 01 con camisetas, manga larga y sudadera. Envíos desde Pamplona.",
+    "meta_description": "BLANC RECORDS: ropa diseñada en Pamplona. Drop 01 con camisetas, manga larga y sudadera.",
     "password_notify": "Avisadme",
     "password_kicker": "Drop 01"
   },
@@ -172,8 +172,8 @@
     "kicker": "Drop 01 ya disponible",
     "shop": "Comprar",
     "drop_heading": "Drop 01",
-    "drop_sub": "Camisetas, manga larga y sudadera. Tirada única, sin reposición. Envíos desde Pamplona.",
-    "marquee": "Drop 01 · Tirada única · Sin reposición · Envíos desde Pamplona"
+    "drop_sub": "Camisetas, manga larga y sudadera. Envíos desde Pamplona.",
+    "marquee": "Drop 01 · Envíos desde Pamplona · Devoluciones en 14 días"
   },
   "size_guide": {
     "how": "Cómo se mide la prenda",
@@ -213,7 +213,7 @@
     "which": "¿Qué talla soy?"
   },
   "announcement": {
-    "messages": "Drop 01 ya disponible|Tirada única · Sin reposición|Envíos desde Pamplona|Devoluciones en 14 días",
+    "messages": "Drop 01 ya disponible|Envíos desde Pamplona|Devoluciones en 14 días",
     "label": "Avisos"
   },
   "filters": {
@@ -225,7 +225,7 @@
   },
   "next_drop": {
     "heading": "Fecha por anunciar",
-    "text": "Lo que se graba una vez no se repite. Apúntate y te avisamos antes que a nadie.",
+    "text": "Apúntate y te avisamos antes que a nadie.",
     "button": "Avisadme",
     "out": "Sale el",
     "days": "días",
@@ -250,7 +250,7 @@
     "copied": "Copiado",
     "done_text": "Ya está aplicado en tu carrito. Si no, escríbelo al pagar. Válido en tu primer pedido, una vez por cliente.",
     "shop": "Ir a comprar",
-    "marquee": "PRIMER PEDIDO · -{{ percent }}% · DROP 01 · TIRADA ÚNICA ·",
+    "marquee": "PRIMER PEDIDO · -{{ percent }}% · DROP 01 ·",
     "tab": "Abrir descuento del {{ percent }}%",
     "bad": "Escribe un email válido.",
     "error": "No hemos podido apuntarte. Revisa el email e inténtalo otra vez.",

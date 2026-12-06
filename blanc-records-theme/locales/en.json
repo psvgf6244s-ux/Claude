@@ -4,11 +4,11 @@
     "pagination": "Pagination",
     "404": "This page does not exist or is no longer available.",
     "password_title": "Coming soon",
-    "password_text": "Drop 01 is on its way. One run, no restocks. Sign up and get in before anyone else.",
+    "password_text": "Drop 01 is on its way. Sign up and get in before anyone else.",
     "password_enter": "Enter with password",
     "password_label": "Password",
     "password_submit": "Enter",
-    "meta_description": "BLANC RECORDS: ropa en tiradas únicas. Drop 01 con camisetas, manga larga y sudadera. Envíos desde Pamplona.",
+    "meta_description": "BLANC RECORDS: clothing designed in Pamplona, Spain. Drop 01 with tees, long sleeve and hoodie.",
     "password_notify": "Notify me",
     "password_kicker": "Drop 01"
   },
@@ -172,8 +172,8 @@
     "kicker": "Drop 01 out now",
     "shop": "Shop now",
     "drop_heading": "Drop 01",
-    "drop_sub": "Tees, long sleeve and hoodie. One run only, no restocks. Shipped from Pamplona, Spain.",
-    "marquee": "Drop 01 · One run only · No restocks · Shipped from Pamplona"
+    "drop_sub": "Tees, long sleeve and hoodie. Shipped from Pamplona, Spain.",
+    "marquee": "Drop 01 · Shipped from Pamplona · 14-day returns"
   },
   "size_guide": {
     "how": "How to measure the garment",
@@ -213,7 +213,7 @@
     "which": "What is my size?"
   },
   "announcement": {
-    "messages": "Drop 01 out now|One run only · No restocks|Shipped from Pamplona|14-day returns",
+    "messages": "Drop 01 out now|Shipped from Pamplona|14-day returns",
     "label": "Announcements"
   },
   "filters": {
@@ -225,7 +225,7 @@
   },
   "next_drop": {
     "heading": "Date to be announced",
-    "text": "Recorded once, never repeated. Sign up and hear about it before anyone else.",
+    "text": "Sign up and we will tell you before anyone else.",
     "button": "Notify me",
     "out": "Drops on",
     "days": "days",
@@ -250,7 +250,7 @@
     "copied": "Copied",
     "done_text": "It is already applied to your cart. If not, enter it at checkout. Valid on your first order, once per customer.",
     "shop": "Start shopping",
-    "marquee": "FIRST ORDER · -{{ percent }}% · DROP 01 · ONE RUN ONLY ·",
+    "marquee": "FIRST ORDER · -{{ percent }}% · DROP 01 ·",
     "tab": "Open {{ percent }}% discount",
     "bad": "Enter a valid email.",
     "error": "We could not sign you up. Check the email and try again.",
