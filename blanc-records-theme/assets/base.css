@@ -744,3 +744,46 @@ button,input,textarea,select{font:inherit;color:inherit}
 .pw2__bg{object-position:50% 50%}
 }
 @media (max-width:640px){.pw2__k,.pw2__title,.pw2__name,.pw2__cd,.pw2__txt,.pw2__form{position:relative;z-index:1}}
+
+/* prelanzamiento: animaciones (intro, REC, letras, contador, grano, paralaje) */
+.pw2__intro{display:none}
+.pw2--intro .pw2__intro{position:fixed;inset:0;z-index:60;display:grid;place-items:center;align-content:center;gap:22px;background:#0a0a0a;clip-path:inset(0 0 0 0);transition:clip-path .9s cubic-bezier(.76,0,.24,1)}
+.pw2__intro.out{clip-path:inset(0 0 100% 0)}
+.pw2__intro .logo-mark{width:min(52vw,280px);height:auto;color:#fff;overflow:visible}
+.pw2__intro .logo-mark path{fill:transparent;stroke:#fff;stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:pwDraw 1.25s cubic-bezier(.65,0,.35,1) .1s forwards,pwFill .45s ease 1.05s forwards}
+.pw2__intro-bar{width:min(52vw,280px);height:1px;background:rgba(255,255,255,.18);overflow:hidden;position:relative}
+.pw2__intro-bar::after{content:"";position:absolute;inset:0;background:#fff;transform-origin:left;transform:scaleX(0);animation:pwBar 1.35s cubic-bezier(.65,0,.35,1) forwards}
+@keyframes pwDraw{to{stroke-dashoffset:0}}
+@keyframes pwFill{to{fill:#fff;stroke-width:0}}
+@keyframes pwBar{to{transform:scaleX(1)}}
+.pw2__grain{position:absolute;inset:-50%;z-index:0;pointer-events:none;opacity:.11;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:pwGrain .9s steps(6) infinite}
+@keyframes pwGrain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-6%,-2%)}80%{transform:translate(5%,4%)}100%{transform:translate(0,0)}}
+.pw2__bg{translate:calc(var(--px,0) * -16px) calc(var(--py,0) * -10px);transition:translate .8s cubic-bezier(.2,.8,.2,1)}
+.pw2__k{display:inline-flex;align-items:center;gap:9px}
+.pw2__k::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff3b30;box-shadow:0 0 0 0 rgba(255,59,48,.6);animation:pwRec 1.6s ease-in-out infinite}
+@keyframes pwRec{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,59,48,.55)}50%{opacity:.35;box-shadow:0 0 0 7px rgba(255,59,48,0)}}
+.pw2--anim .pw2__top,.pw2--anim .pw2__k,.pw2--anim .pw2__cd>div,.pw2--anim .pw2__txt,.pw2--anim .pw2__form,.pw2--anim .pw2__foot{opacity:0;transform:translateY(18px)}
+.pw2--anim .pw2__title{opacity:0}
+.pw2--go .pw2__title{opacity:1}
+.pw2--go .pw2__top,.pw2--go .pw2__k,.pw2--go .pw2__cd>div,.pw2--go .pw2__txt,.pw2--go .pw2__form,.pw2--go .pw2__foot{animation:pwIn .9s cubic-bezier(.2,.8,.2,1) forwards}
+.pw2--go .pw2__top{animation-delay:.05s}
+.pw2--go .pw2__k{animation-delay:.2s}
+.pw2--go .pw2__cd>div:nth-child(1){animation-delay:.75s}
+.pw2--go .pw2__cd>div:nth-child(2){animation-delay:.83s}
+.pw2--go .pw2__cd>div:nth-child(3){animation-delay:.91s}
+.pw2--go .pw2__cd>div:nth-child(4){animation-delay:.99s}
+.pw2--go .pw2__txt{animation-delay:1.05s}
+.pw2--go .pw2__form{animation-delay:1.18s}
+.pw2--go .pw2__foot{animation-delay:1.32s}
+@keyframes pwIn{to{opacity:1;transform:none}}
+.pw2__title .ch{display:inline-block;animation:pwChar .95s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 45ms + 300ms)}
+.pw2__title .sp{display:inline-block;width:.26em}
+@keyframes pwChar{from{transform:translateY(.6em) rotate(4deg);opacity:0;filter:blur(8px)}}
+.pw2__cd b{display:block}
+.pw2__cd b.roll{animation:pwRoll .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes pwRoll{from{transform:translateY(-60%);opacity:0;filter:blur(3px)}}
+.pw2__row button{position:relative;overflow:hidden;transition:transform .25s,background .25s}
+.pw2__row button::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(0,0,0,.14) 50%,transparent 70%);transform:translateX(-110%);animation:pwShine 3.6s ease-in-out 2.4s infinite}
+.pw2__row button:hover{transform:translateY(-1px)}
+@keyframes pwShine{55%,100%{transform:translateX(110%)}}
+@media (prefers-reduced-motion:reduce){.pw2--intro .pw2__intro{display:none}.pw2__grain,.pw2__k::before,.pw2__row button::after,.pw2__title .ch,.pw2__cd b.roll{animation:none}.pw2--anim .pw2__top,.pw2--anim .pw2__k,.pw2--anim .pw2__cd>div,.pw2--anim .pw2__txt,.pw2--anim .pw2__form,.pw2--anim .pw2__foot,.pw2--anim .pw2__title{opacity:1;transform:none;animation:none}.pw2__bg{translate:none}}
